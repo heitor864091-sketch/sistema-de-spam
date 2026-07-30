@@ -1,0 +1,29 @@
+Contexto:
+Uma empresa de mkt deseja identificar quais mensagems de 
+e-mail são spams. 
+
+Objetivo:
+Crie uma aplicação, para fazer a indentificação das mensagens
+e verificar o que é spam e o que não é spam.
+
+Aplicação com espaço para declarar a mensagem 
+e a aplicação tras o feedback, do conteudo, sendo ou não spam.  
+
+Estilo:
+Aplicação com streamlit para web
+
+Tom:
+NIvel empresarial 
+
+Público:
+Funcionarios da empresa vão utilizar
+
+Formato da resposta:
+
+Stack:  aplicação template no streamlit, biblioteca tensorflow
+para analise de spam. vou hospedar no render 
+aplicação python.  
+preciso testar localmente.
+script no github.  
+apenas um arquivo, envie o requiments.txt para realizar a instalação 
+no servidor da nuvem.  
